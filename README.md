@@ -1,6 +1,6 @@
 # MSW Packages
 
-## OverView
+## Overview
 This repository provides various feature packages for use in MapleStory Worlds (MSW).
 
 Each package folder includes a .modpackage file along with the mlua source files used in the package.
